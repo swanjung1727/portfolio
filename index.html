@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>정은영 · 마음을 잇는 예비 사회복지사</title>
+<style>
+  :root { --main:#028090; --main-dark:#01606C; --sub:#FFF6E5; --point:#F96167; --text:#1A1A1A; --muted:#5B6B70; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { word-break:keep-all; overflow-wrap:break-word; font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif; color:var(--text); background:#fff; line-height:1.7; }
+  nav { position:sticky; top:0; z-index:10; background:#fff; border-bottom:1px solid #eee; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:6px 16px; padding:14px 24px; }
+  nav a { color:var(--main); text-decoration:none; margin-left:16px; }
+  header { background:var(--main); color:#fff; text-align:center; padding:80px 20px; }
+  header h1 { font-size:clamp(30px, 7vw, 44px); }
+  header p { font-size:clamp(15px, 3.6vw, 18px); }
+  section { max-width:1040px; margin:0 auto; padding:64px 20px; scroll-margin-top:64px; }
+  h2 { color:var(--main); margin-bottom:20px; }
+  #about p { margin-bottom:12px; }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:20px; }
+  .card { background:#fff; border:1px solid #F0E4CC; border-radius:14px; overflow:hidden; display:flex; flex-direction:column; }
+  .card .media { background:var(--sub); aspect-ratio:4/3; display:flex; align-items:center; justify-content:center; }
+  .card img, .card video { width:100%; height:100%; object-fit:contain; display:block; }
+  .card audio { width:100%; display:block; }
+  .card .body { padding:14px 16px 18px; }
+  .tag { display:inline-block; font-size:12px; color:#fff; background:var(--point); border-radius:20px; padding:2px 10px; margin-bottom:6px; }
+  .card h3 { font-size:17px; margin-bottom:4px; }
+  .card p { font-size:14px; color:var(--muted); }
+  .card .tool { margin-top:8px; font-size:13px; color:var(--main-dark); }
+  .skills span { display:inline-block; background:var(--sub); padding:6px 14px; border-radius:20px; margin:4px; }
+  .skill-group { margin-bottom:18px; }
+  .skill-group h3 { font-size:15px; color:var(--muted); margin-bottom:4px; }
+  #contact p { background:var(--sub); border-left:4px solid var(--point); padding:16px 20px; border-radius:8px; }
+  footer { text-align:center; padding:28px 20px; background:var(--sub); font-size:14px; }
+  @media (max-width:600px) {
+    nav { padding:10px 16px; }
+    nav a { margin-left:0; margin-right:14px; }
+    header { padding:56px 16px; }
+    section { padding:48px 16px; }
+  }
+  footer .credit { font-size:12px; color:var(--muted); margin-top:4px; }
+</style>
+</head>
+<body>
+  <nav><strong>정은영</strong><div><a href="#about">소개</a><a href="#projects">프로젝트</a><a href="#skills">스킬</a><a href="#contact">연락처</a></div></nav>
+  <header><h1>정은영</h1><p>마음을 잇는 예비 사회복지사 · 혜전대학교 사회복지과</p></header>
+  <section id="about"><h2>소개</h2>
+    <p>혜전대학교 사회복지과에 다니는 정은영입니다. 어르신, 아이, 지역 주민처럼 도움이 필요한 사람 곁에 오래 머무는 사회복지사가 되고 싶습니다.</p>
+    <p>이번 학기 'AI의 창의적 활용' 수업에서 포스터, 리플릿, 영상, 팟캐스트를 처음 만들어 봤습니다. AI는 금방 그럴듯한 결과를 내주지만 글자 오류나 사실과 다른 표현이 섞여 있어서, 한 줄씩 확인하고 고치는 일은 제 몫이었습니다. 어르신이 읽을 안내문은 글자를 크게, 내용은 짧게 만들어야 한다는 것도 직접 만들어 보며 알게 됐습니다.</p>
+  </section>
+
+  <section id="projects"><h2>프로젝트</h2>
+    <div class="gallery">
+      <article class="card"><div class="media"><img src="images/w06_poster.jpg" alt="혜전대학교 사회복지과 2027학년도 신입생 모집 포스터"></div>
+        <div class="body"><span class="tag">6주차 · 이미지</span><h3>사회복지과 홍보 포스터</h3><p>2027학년도 신입생 모집 포스터입니다. 어르신부터 아이까지 지역사회 복지 현장을 한 장에 담았고, 세 번 고쳐 완성했습니다.</p><p class="tool">사용 AI: 나노바나나 Pro (Gemini)</p></div></article>
+
+      <article class="card"><div class="media"><img src="images/w06_mascot.jpg" alt="사회복지사 마스코트 캐릭터 네 가지 동작"></div>
+        <div class="body"><span class="tag">6주차 · 이미지</span><h3>사회복지사 마스코트 캐릭터</h3><p>인사, 악수, 엄지 척, 응원 네 가지 동작을 같은 모습으로 맞췄습니다. 9주차 영상에도 이 캐릭터를 썼습니다.</p><p class="tool">사용 AI: 나노바나나 Pro (Gemini)</p></div></article>
+
+      <article class="card"><div class="media"><img src="images/w06_infographic.jpg" alt="따뜻한 복지관 이용 수칙 인포그래픽 6칸"></div>
+        <div class="body"><span class="tag">6주차 · 이미지</span><h3>복지관 이용 수칙 인포그래픽</h3><p>인사하기, 차례대로 접수하기 등 복지관 이용 약속 6가지를 그림 한 칸씩으로 나눴습니다.</p><p class="tool">사용 AI: 나노바나나 Pro (Gemini)</p></div></article>
+
+      <article class="card"><div class="media"><img src="images/w07_cardnews.jpg" alt="카드뉴스 마음을 잇는 첫걸음 6장"></div>
+        <div class="body"><span class="tag">7주차 · 이미지</span><h3>카드뉴스 「마음을 잇는 첫걸음」</h3><p>예비 사회복지사가 기억할 소통 방법 4가지를 6장짜리 카드뉴스로 만들었습니다.</p><p class="tool">사용 AI: 나노바나나 Pro (배경 그림) · 미리캔버스 (글자 배치)</p></div></article>
+
+      <article class="card"><div class="media"><img src="images/w07_leaflet_outer.jpg" alt="낙상 예방 3단 리플릿 바깥면"></div>
+        <div class="body"><span class="tag">7주차 · 이미지</span><h3>어르신 낙상 예방 리플릿 (바깥면)</h3><p>노인복지관 안내데스크에 둘 A4 3단 리플릿 앞표지입니다. 연락처가 적힌 부분은 흐리게 가렸습니다.</p><p class="tool">사용 AI: 이미지 생성 AI로 글자 없는 그림을 만들고 문구는 따로 배치</p></div></article>
+
+      <article class="card"><div class="media"><img src="images/w07_leaflet_inner.jpg" alt="낙상 예방 3단 리플릿 안쪽면"></div>
+        <div class="body"><span class="tag">7주차 · 이미지</span><h3>어르신 낙상 예방 리플릿 (안쪽면)</h3><p>침대에서, 걸을 때, 도움 요청 세 가지 상황별 수칙입니다. 어르신이 읽기 쉽게 그림은 크게, 문장은 짧게 했습니다.</p><p class="tool">사용 AI: 이미지 생성 AI로 글자 없는 그림을 만들고 문구는 따로 배치</p></div></article>
+
+      <article class="card"><div class="media"><video src="images/w09_guide_video.mp4" poster="images/w09_guide_video_poster.jpg" controls playsinline preload="none"></video></div>
+        <div class="body"><span class="tag">9주차 · 영상</span><h3>따뜻한 복지관 이용 수칙 영상</h3><p>6주차 인포그래픽을 4개 장면, 21초 안내 영상으로 바꿨습니다. 로비 간판 오타를 찾아 다시 만들었습니다.</p><p class="tool">사용 AI: Gemini Veo (로비 장면) · Claude (편집·자막)</p></div></article>
+
+      <article class="card"><div class="media"><video src="images/w09_dept_video.mp4" poster="images/w09_dept_video_poster.jpg" controls playsinline preload="none"></video></div>
+        <div class="body"><span class="tag">9주차 · 영상</span><h3>사회복지과 홍보 영상</h3><p>스토리보드부터 짜서 만든 22초 학과 홍보 영상입니다. 6~7주차에 만든 그림으로 4개 장면을 구성했습니다.</p><p class="tool">사용 AI: 나노바나나 Pro · ChatGPT (그림) · Claude (편집·자막)</p></div></article>
+
+      <article class="card"><div class="media"><img src="images/w10_podcast_cover.jpg" alt="따뜻한 손길 라디오 팟캐스트 커버"></div>
+        <div class="body"><span class="tag">10주차 · 오디오</span><h3>따뜻한 손길 라디오 EP.01</h3><p>"사회복지사는 봉사하는 사람일까?"를 두 진행자가 이야기하는 팟캐스트입니다.</p><audio src="images/w10_podcast.mp3" controls preload="none"></audio><p class="tool">사용 AI: Claude (대본 초안) · 타입캐스트 (목소리) · 캡컷 (편집)</p></div></article>
+
+      <article class="card"><div class="media"><video src="images/w10_reels_dubbing.mp4" poster="images/w10_reels_dubbing_poster.jpg" controls playsinline preload="none"></video></div>
+        <div class="body"><span class="tag">10주차 · 영상</span><h3>학과 홍보 릴스 (AI 내레이션)</h3><p>9주차 홍보 영상을 세로 릴스(9:16)로 바꾸고 장면마다 AI 목소리로 내레이션을 입혔습니다.</p><p class="tool">사용 AI: 타입캐스트 (내레이션) · 캡컷 (세로 편집)</p></div></article>
+    </div>
+  </section>
+
+  <section id="skills"><h2>스킬</h2>
+    <div class="skill-group"><h3>이미지</h3><div class="skills"><span>나노바나나 Pro (Gemini)</span><span>ChatGPT 이미지</span><span>미리캔버스</span></div></div>
+    <div class="skill-group"><h3>영상 · 소리</h3><div class="skills"><span>Gemini Veo</span><span>캡컷</span><span>타입캐스트</span><span>수노</span><span>NotebookLM</span></div></div>
+    <div class="skill-group"><h3>글 · 웹사이트</h3><div class="skills"><span>Gemini</span><span>Claude</span><span>Google Antigravity</span><span>GitHub Pages</span></div></div>
+    <div class="skill-group"><h3>이번 학기 해 본 일</h3><div class="skills"><span>어르신 대상 안내 리플릿 기획</span><span>영상 스토리보드 작성</span><span>팟캐스트 대본 다듬기</span><span>AI 결과물 사실 확인과 수정</span></div></div>
+  </section>
+  <section id="contact"><h2>연락처</h2>
+    <p>전화번호와 이메일은 공개하지 않습니다. 연락이 필요하시면 혜전대학교 사회복지과 학과사무실을 통해 부탁드립니다.</p>
+  </section>
+  <footer>
+    <p>이 사이트의 글과 작품은 AI 도구(Gemini, Claude 등)의 도움으로 만들고 직접 다듬었습니다.</p>
+    <p class="credit">팟캐스트·릴스 목소리: 타입캐스트 · 팟캐스트 배경음악: CapCut 무료 음원 「Calm piano background music」(harryfaoki)</p>
+    <p class="credit">© 2026 정은영 · 혜전대학교 사회복지과 'AI의 창의적 활용' 수업 과제</p>
+  </footer>
+</body>
+</html>
